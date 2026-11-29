@@ -1,5 +1,5 @@
 // Auto-generated. Do not edit manually.
 // Verified Netherlands HTTP/HTTPS proxies with HTTPS support.
 function FindProxyForURL(url, host) {
-    return "PROXY 144.124.251.24:10062; PROXY 144.124.251.24:10749; PROXY 144.124.251.24:10492; PROXY 144.124.251.24:10846; PROXY 144.124.251.24:10522; PROXY 95.85.24.83:8118; DIRECT";
+    return "PROXY 144.124.251.24:11480; PROXY 144.124.251.24:11108; PROXY 111.119.162.248:10963; DIRECT";
 }
