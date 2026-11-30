@@ -7,7 +7,7 @@
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 1538,
+    "latency_ms": 1026,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -19,19 +19,31 @@
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 1616,
+    "latency_ms": 1089,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "209.250.236.82:10802",
+    "proxy": "88.198.69.51:1080",
     "type": "socks5",
-    "ip": "31.133.86.34",
+    "ip": "45.66.94.140",
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 1977,
+    "latency_ms": 1727,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "213.171.212.110:8080",
+    "type": "http",
+    "ip": "213.171.212.110",
+    "country_code": "GB",
+    "country": "United Kingdom",
+    "city": "London",
+    "latency_ms": 1751,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -43,7 +55,7 @@
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 2754,
+    "latency_ms": 1904,
     "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   },
@@ -55,32 +67,20 @@
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 3349,
+    "latency_ms": 2146,
     "ip_check": "https://ifconfig.me/ip",
     "https_check": "https://example.com/"
   },
   {
     "status": "ok",
-    "proxy": "5.78.181.0:9052",
+    "proxy": "95.216.8.124:1083",
     "type": "socks5",
-    "ip": "31.58.214.137",
-    "country_code": "GB",
-    "country": "United Kingdom",
-    "city": "Windsor",
-    "latency_ms": 6346,
-    "ip_check": "https://ifconfig.me/ip",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "213.171.212.110:8080",
-    "type": "http",
-    "ip": "213.171.212.110",
+    "ip": "37.252.26.92",
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 7548,
-    "ip_check": "https://api64.ipify.org?format=json",
+    "latency_ms": 2639,
+    "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   }
 ]
