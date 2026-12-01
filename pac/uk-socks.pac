@@ -2,5 +2,5 @@
 // SOCKS PAC for Uk: SOCKS4 and SOCKS5 endpoints.
 // PAC has no standard SOCKS4/SOCKS5 selector; SOCKS entries are intentionally combined.
 function FindProxyForURL(url, host) {
-    return "SOCKS 134.209.29.120:1080; SOCKS 88.198.69.51:1080; SOCKS 95.216.8.124:1083; DIRECT";
+    return "SOCKS 134.209.29.120:1080; SOCKS 157.90.113.23:9052; SOCKS 111.119.162.248:10900; SOCKS 111.119.162.248:10900; DIRECT";
 }
