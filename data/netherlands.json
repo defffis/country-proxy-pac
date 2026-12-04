@@ -7,7 +7,55 @@
     "country_code": "NL",
     "country": "Netherlands",
     "city": "Alkmaar",
-    "latency_ms": 982,
+    "latency_ms": 1509,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "5.75.133.113:10806",
+    "type": "socks5",
+    "ip": "86.104.23.193",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "latency_ms": 2321,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "116.202.32.250:1081",
+    "type": "socks5",
+    "ip": "185.13.225.56",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Deventer",
+    "latency_ms": 2501,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
+    "proxy": "5.255.123.162:1080",
+    "type": "socks5",
+    "ip": "5.255.123.162",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Alkmaar",
+    "latency_ms": 2555,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "87.106.70.153:8118",
+    "type": "http",
+    "ip": "192.42.116.19",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "latency_ms": 2579,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -19,9 +67,9 @@
     "country_code": "NL",
     "country": "Netherlands",
     "city": "Alkmaar",
-    "latency_ms": 997,
+    "latency_ms": 4185,
     "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
+    "https_check": "https://example.com/"
   },
   {
     "status": "ok",
@@ -31,9 +79,45 @@
     "country_code": "NL",
     "country": "Netherlands",
     "city": "Amsterdam",
-    "latency_ms": 2435,
-    "ip_check": "https://api.ipify.org?format=json",
+    "latency_ms": 4361,
+    "ip_check": "https://icanhazip.com/",
     "https_check": "https://example.com/"
+  },
+  {
+    "status": "ok",
+    "proxy": "5.255.99.75:1080",
+    "type": "socks5",
+    "ip": "5.255.99.75",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Dronten",
+    "latency_ms": 6065,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "5.255.113.177:1080",
+    "type": "socks5",
+    "ip": "5.255.113.177",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Alkmaar",
+    "latency_ms": 6634,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
+    "proxy": "185.135.81.149:9060",
+    "type": "socks5",
+    "ip": "45.141.117.217",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "latency_ms": 12336,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
@@ -43,68 +127,8 @@
     "country_code": "NL",
     "country": "Netherlands",
     "city": "Dronten",
-    "latency_ms": 2821,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "5.255.123.162:1080",
-    "type": "socks5",
-    "ip": "5.255.123.162",
-    "country_code": "NL",
-    "country": "Netherlands",
-    "city": "Alkmaar",
-    "latency_ms": 3018,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "128.199.37.92:1080",
-    "type": "socks5",
-    "ip": "128.199.37.92",
-    "country_code": "NL",
-    "country": "Netherlands",
-    "city": "Amsterdam",
-    "latency_ms": 5186,
-    "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "128.199.37.92:1080",
-    "type": "socks4",
-    "ip": "128.199.37.92",
-    "country_code": "NL",
-    "country": "Netherlands",
-    "city": "Amsterdam",
-    "latency_ms": 6284,
-    "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
-  },
-  {
-    "status": "ok",
-    "proxy": "95.31.115.101:9150",
-    "type": "socks5",
-    "ip": "192.42.116.60",
-    "country_code": "NL",
-    "country": "Netherlands",
-    "city": "Amsterdam",
-    "latency_ms": 8218,
-    "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "37.18.73.60:5566",
-    "type": "socks5",
-    "ip": "192.42.116.92",
-    "country_code": "NL",
-    "country": "Netherlands",
-    "city": "Amsterdam",
-    "latency_ms": 11191,
+    "latency_ms": 20701,
     "ip_check": "https://icanhazip.com/",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+    "https_check": "https://www.google.com/generate_204"
   }
 ]
