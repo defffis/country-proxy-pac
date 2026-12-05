@@ -1,5 +1,5 @@
 // Auto-generated. Do not edit manually.
 // Verified Uk HTTP/HTTPS proxies with HTTPS support.
 function FindProxyForURL(url, host) {
-    return "PROXY 178.62.10.54:10000; PROXY 134.209.29.120:3128; DIRECT";
+    return "PROXY 81.168.119.85:5443; PROXY 134.209.29.120:3128; DIRECT";
 }

@@ -7,7 +7,7 @@
     "country_code": "DE",
     "country": "Germany",
     "city": "Frankfurt am Main",
-    "latency_ms": 1372,
+    "latency_ms": 1684,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -19,19 +19,7 @@
     "country_code": "DE",
     "country": "Germany",
     "city": "Frankfurt am Main",
-    "latency_ms": 1537,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "80.211.131.230:9050",
-    "type": "socks5",
-    "ip": "185.220.101.158",
-    "country_code": "DE",
-    "country": "Germany",
-    "city": "Schonwalde-Glien",
-    "latency_ms": 2458,
+    "latency_ms": 1870,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -43,32 +31,44 @@
     "country_code": "DE",
     "country": "Germany",
     "city": "Leipzig",
-    "latency_ms": 3881,
+    "latency_ms": 2919,
     "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
-  },
-  {
-    "status": "ok",
-    "proxy": "77.239.97.89:1080",
-    "type": "http",
-    "ip": "77.239.97.89",
-    "country_code": "DE",
-    "country": "Germany",
-    "city": "Frankfurt am Main",
-    "latency_ms": 6415,
-    "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "77.239.97.89:1080",
-    "type": "socks5",
-    "ip": "2a0f:cdc6:500:1160::2",
+    "proxy": "193.158.12.141:4153",
+    "type": "socks4",
+    "ip": "193.158.12.141",
+    "country_code": "DE",
+    "country": "Germany",
+    "city": "Berlin",
+    "latency_ms": 3523,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
+    "proxy": "176.115.192.185:1080",
+    "type": "socks4",
+    "ip": "31.76.64.124",
     "country_code": "DE",
     "country": "Germany",
     "city": "Frankfurt am Main",
-    "latency_ms": 11143,
-    "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://example.com/"
+    "latency_ms": 4027,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "82.27.2.166:3128",
+    "type": "http",
+    "ip": "82.27.2.166",
+    "country_code": "DE",
+    "country": "Germany",
+    "city": "Frankfurt am Main",
+    "latency_ms": 10848,
+    "ip_check": "https://icanhazip.com/",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   }
 ]
