@@ -1,13 +1,25 @@
 [
   {
     "status": "ok",
+    "proxy": "46.232.249.209:40001",
+    "type": "socks4",
+    "ip": "104.28.193.116",
+    "country_code": "DE",
+    "country": "Germany",
+    "city": "Nuremberg",
+    "latency_ms": 1428,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
     "proxy": "161.35.70.249:1080",
     "type": "socks5",
     "ip": "161.35.70.249",
     "country_code": "DE",
     "country": "Germany",
     "city": "Frankfurt am Main",
-    "latency_ms": 1501,
+    "latency_ms": 1672,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -19,7 +31,7 @@
     "country_code": "DE",
     "country": "Germany",
     "city": "Frankfurt am Main",
-    "latency_ms": 2063,
+    "latency_ms": 1739,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -27,12 +39,24 @@
     "status": "ok",
     "proxy": "91.107.179.68:10809",
     "type": "socks5",
-    "ip": "104.28.207.215",
+    "ip": "104.28.239.219",
     "country_code": "DE",
     "country": "Germany",
     "city": "Leipzig",
-    "latency_ms": 9337,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+    "latency_ms": 6769,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "37.18.73.60:5566",
+    "type": "socks5",
+    "ip": "185.220.101.47",
+    "country_code": "DE",
+    "country": "Germany",
+    "city": "Hennigsdorf",
+    "latency_ms": 12176,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://example.com/"
   }
 ]
