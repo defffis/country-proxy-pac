@@ -1,14 +1,1 @@
-[
-  {
-    "status": "ok",
-    "proxy": "178.183.91.132:1080",
-    "type": "socks5",
-    "ip": "178.183.91.132",
-    "country_code": "PL",
-    "country": "Poland",
-    "city": "Lubraniec",
-    "latency_ms": 11313,
-    "ip_check": "https://ifconfig.me/ip",
-    "https_check": "https://www.google.com/generate_204"
-  }
-]
+[]

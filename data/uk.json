@@ -1,13 +1,13 @@
 [
   {
     "status": "ok",
-    "proxy": "134.209.29.120:1080",
-    "type": "socks5",
-    "ip": "134.209.29.120",
+    "proxy": "18.171.224.11:443",
+    "type": "socks4",
+    "ip": "18.171.224.11",
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 1531,
+    "latency_ms": 820,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -19,20 +19,20 @@
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 1583,
+    "latency_ms": 3082,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "111.119.162.248:10932",
-    "type": "socks4",
-    "ip": "8.208.75.96",
+    "proxy": "134.209.29.120:1080",
+    "type": "socks5",
+    "ip": "134.209.29.120",
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 17692,
-    "ip_check": "https://icanhazip.com/",
+    "latency_ms": 3793,
+    "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   }
 ]
