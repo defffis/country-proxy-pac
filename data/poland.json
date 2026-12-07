@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "status": "ok",
+    "proxy": "5.75.133.113:10813",
+    "type": "socks5",
+    "ip": "128.90.170.12",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Warsaw",
+    "latency_ms": 3677,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "185.238.236.226:58080",
+    "type": "http",
+    "ip": "185.238.236.99",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Domaniow",
+    "latency_ms": 3898,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "185.238.238.169:58080",
+    "type": "http",
+    "ip": "185.238.236.99",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Domaniow",
+    "latency_ms": 11365,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://example.com/"
+  }
+]
