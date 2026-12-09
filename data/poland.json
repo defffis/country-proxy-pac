@@ -1,14 +1,14 @@
 [
   {
     "status": "ok",
-    "proxy": "185.14.149.33:4145",
-    "type": "socks4",
-    "ip": "185.14.148.66",
+    "proxy": "45.94.21.125:10809",
+    "type": "http",
+    "ip": "2.59.253.251",
     "country_code": "PL",
     "country": "Poland",
-    "city": "Zielona Gora",
-    "latency_ms": 4808,
+    "city": "Warsaw",
+    "latency_ms": 4685,
     "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+    "https_check": "https://www.google.com/generate_204"
   }
 ]
