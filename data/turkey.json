@@ -1,15 +1,27 @@
 [
   {
     "status": "ok",
-    "proxy": "116.202.32.250:1082",
-    "type": "socks5",
-    "ip": "82.47.121.150",
+    "proxy": "79.98.32.110:1080",
+    "type": "socks4",
+    "ip": "213.247.41.52",
     "country_code": "TR",
     "country": "Turkey",
-    "city": "Istanbul",
-    "latency_ms": 4870,
-    "ip_check": "https://api64.ipify.org?format=json",
+    "city": "Adana",
+    "latency_ms": 2745,
+    "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://example.com/"
+  },
+  {
+    "status": "ok",
+    "proxy": "85.105.194.113:4153",
+    "type": "socks4",
+    "ip": "85.105.194.113",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Turgutlu",
+    "latency_ms": 2831,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
@@ -19,9 +31,21 @@
     "country_code": "TR",
     "country": "Turkey",
     "city": "Erzincan",
-    "latency_ms": 5570,
+    "latency_ms": 4613,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "176.236.37.132:1080",
+    "type": "socks4",
+    "ip": "176.236.37.132",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Istanbul",
+    "latency_ms": 4907,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   },
   {
     "status": "ok",
@@ -31,8 +55,8 @@
     "country_code": "TR",
     "country": "Turkey",
     "city": "Istanbul",
-    "latency_ms": 10899,
-    "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://example.com/"
+    "latency_ms": 8836,
+    "ip_check": "https://icanhazip.com/",
+    "https_check": "https://www.google.com/generate_204"
   }
 ]

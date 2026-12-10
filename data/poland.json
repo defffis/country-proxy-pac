@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "status": "ok",
+    "proxy": "31.42.2.113:5678",
+    "type": "socks4",
+    "ip": "31.42.1.124",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Czestochowa",
+    "latency_ms": 2180,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://example.com/"
+  },
+  {
+    "status": "ok",
+    "proxy": "185.32.4.126:4153",
+    "type": "socks4",
+    "ip": "185.32.4.126",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Lobez",
+    "latency_ms": 2773,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://example.com/"
+  },
+  {
+    "status": "ok",
+    "proxy": "109.95.175.64:1080",
+    "type": "socks5",
+    "ip": "109.95.175.64",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Lubawa",
+    "latency_ms": 9484,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://example.com/"
+  }
+]
