@@ -1,50 +1,62 @@
 [
   {
     "status": "ok",
-    "proxy": "34.229.190.39:4091",
+    "proxy": "3.96.141.200:8084",
     "type": "http",
-    "ip": "192.42.116.143",
+    "ip": "192.42.116.116",
     "country_code": "NL",
     "country": "Netherlands",
     "city": "Amsterdam",
-    "latency_ms": 2234,
+    "latency_ms": 2636,
     "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   },
   {
     "status": "ok",
-    "proxy": "212.118.42.203:3128",
+    "proxy": "56.228.13.15:6102",
     "type": "http",
-    "ip": "212.118.42.203",
+    "ip": "192.42.116.109",
     "country_code": "NL",
     "country": "Netherlands",
     "city": "Amsterdam",
-    "latency_ms": 2773,
+    "latency_ms": 3582,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://example.com/"
+  },
+  {
+    "status": "ok",
+    "proxy": "16.18.22.211:42187",
+    "type": "http",
+    "ip": "192.42.116.66",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "latency_ms": 3723,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
+    "proxy": "15.232.45.244:13386",
+    "type": "http",
+    "ip": "192.42.116.60",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "latency_ms": 4983,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "18.222.28.236:8090",
+    "proxy": "108.137.124.195:15116",
     "type": "http",
-    "ip": "192.42.116.145",
+    "ip": "192.42.116.102",
     "country_code": "NL",
     "country": "Netherlands",
     "city": "Amsterdam",
-    "latency_ms": 2969,
+    "latency_ms": 5982,
     "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://example.com/"
-  },
-  {
-    "status": "ok",
-    "proxy": "13.215.184.250:32485",
-    "type": "http",
-    "ip": "192.42.116.52",
-    "country_code": "NL",
-    "country": "Netherlands",
-    "city": "Amsterdam",
-    "latency_ms": 8387,
-    "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://example.com/"
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   }
 ]
