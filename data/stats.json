@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:49:27Z",
+  "updated_at": "2026-12-17T02:57:53Z",
   "target_countries": {
     "TR": "turkey",
     "IN": "india",
@@ -12,8 +12,8 @@
   "sources": 20,
   "candidates": 20000,
   "candidate_limit": 20000,
-  "tcp_live_candidates": 11594,
-  "working_target_country_proxies": 37,
+  "tcp_live_candidates": 9259,
+  "working_target_country_proxies": 38,
   "max_workers": 100,
   "max_pac_proxies_per_country": 40,
   "max_list_proxies_per_country": 100,
@@ -23,42 +23,42 @@
   "geoip": "ipwho.is",
   "selection": "lowest HTTPS latency per country",
   "diagnostics": {
-    "http_tested": 1731,
-    "https_proxy_tested": 9863,
+    "http_tested": 1453,
+    "https_proxy_tested": 7806,
     "socks4_tested": 0,
     "socks5_tested": 0,
-    "external_ip_found": 272,
-    "external_ip_failed": 11322,
-    "https_ok": 162,
-    "https_failed": 110,
-    "geoip_ok": 162,
+    "external_ip_found": 145,
+    "external_ip_failed": 9114,
+    "https_ok": 81,
+    "https_failed": 64,
+    "geoip_ok": 81,
     "geoip_failed": 0,
     "request_failed": 0
   },
   "countries": {
     "TR": {
       "name": "turkey",
-      "country": "Turkey",
-      "working": 2,
-      "http": 2,
+      "country": null,
+      "working": 0,
+      "http": 0,
       "https": 0,
       "socks4": 0,
       "socks5": 0,
-      "pac_http_https": 2,
+      "pac_http_https": 0,
       "socks_pac": 0,
-      "best_latency_ms": 5726
+      "best_latency_ms": null
     },
     "IN": {
       "name": "india",
       "country": "India",
-      "working": 8,
-      "http": 8,
+      "working": 7,
+      "http": 7,
       "https": 0,
       "socks4": 0,
       "socks5": 0,
-      "pac_http_https": 8,
+      "pac_http_https": 7,
       "socks_pac": 0,
-      "best_latency_ms": 2446
+      "best_latency_ms": 2593
     },
     "PL": {
       "name": "poland",
@@ -70,137 +70,137 @@
       "socks5": 0,
       "pac_http_https": 1,
       "socks_pac": 0,
-      "best_latency_ms": 6610
+      "best_latency_ms": 7069
     },
     "NL": {
       "name": "netherlands",
       "country": "Netherlands",
-      "working": 5,
-      "http": 5,
+      "working": 13,
+      "http": 13,
       "https": 0,
       "socks4": 0,
       "socks5": 0,
-      "pac_http_https": 5,
+      "pac_http_https": 13,
       "socks_pac": 0,
-      "best_latency_ms": 2616
+      "best_latency_ms": 1623
     },
     "DE": {
       "name": "germany",
       "country": "Germany",
-      "working": 5,
-      "http": 5,
+      "working": 4,
+      "http": 4,
       "https": 0,
       "socks4": 0,
       "socks5": 0,
-      "pac_http_https": 5,
+      "pac_http_https": 4,
       "socks_pac": 0,
-      "best_latency_ms": 1322
+      "best_latency_ms": 1539
     },
     "US": {
       "name": "usa",
       "country": "United States",
-      "working": 15,
-      "http": 15,
+      "working": 11,
+      "http": 11,
       "https": 0,
       "socks4": 0,
       "socks5": 0,
-      "pac_http_https": 15,
+      "pac_http_https": 11,
       "socks_pac": 0,
-      "best_latency_ms": 409
+      "best_latency_ms": 389
     },
     "GB": {
       "name": "uk",
       "country": "United Kingdom",
-      "working": 1,
-      "http": 1,
+      "working": 2,
+      "http": 2,
       "https": 0,
       "socks4": 0,
       "socks5": 0,
-      "pac_http_https": 1,
+      "pac_http_https": 2,
       "socks_pac": 0,
-      "best_latency_ms": 1245
+      "best_latency_ms": 1373
     }
   },
   "source_stats": {
     "http:https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt": {
-      "found": 1246,
-      "valid": 1246
+      "found": 1052,
+      "valid": 1052
     },
     "socks4:https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt": {
-      "found": 326,
-      "valid": 326
+      "found": 454,
+      "valid": 454
     },
     "socks5:https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt": {
       "found": 264,
       "valid": 264
     },
     "http:https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt": {
-      "found": 2110,
-      "valid": 2110
+      "found": 2023,
+      "valid": 2023
     },
     "socks4:https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks4.txt": {
-      "found": 2043,
-      "valid": 2043
+      "found": 1837,
+      "valid": 1837
     },
     "socks5:https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt": {
-      "found": 1687,
-      "valid": 1687
+      "found": 1630,
+      "valid": 1630
     },
     "http:https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt": {
-      "found": 3749,
-      "valid": 3749
+      "found": 4878,
+      "valid": 4878
     },
     "https:https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/https/data.txt": {
-      "found": 1013,
-      "valid": 1013
+      "found": 972,
+      "valid": 972
     },
     "socks4:https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/socks4/data.txt": {
-      "found": 1001,
-      "valid": 1001
+      "found": 1140,
+      "valid": 1140
     },
     "socks5:https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/socks5/data.txt": {
-      "found": 6695,
-      "valid": 6695
+      "found": 6777,
+      "valid": 6777
     },
     "http:https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt": {
-      "found": 112,
-      "valid": 112
+      "found": 126,
+      "valid": 126
     },
     "https:https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt": {
-      "found": 30198,
-      "valid": 30198
+      "found": 30516,
+      "valid": 30516
     },
     "socks4:https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt": {
-      "found": 1003,
-      "valid": 1003
+      "found": 1121,
+      "valid": 1121
     },
     "socks5:https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt": {
-      "found": 1025,
-      "valid": 1025
+      "found": 1144,
+      "valid": 1144
     },
     "https:https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS_RAW.txt": {
-      "found": 94,
-      "valid": 94
+      "found": 116,
+      "valid": 116
     },
     "socks4:https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4_RAW.txt": {
       "found": 150,
       "valid": 150
     },
     "http:https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/http/data.txt": {
-      "found": 855,
-      "valid": 855
+      "found": 693,
+      "valid": 693
     },
     "https:https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/https/data.txt": {
-      "found": 214,
-      "valid": 214
+      "found": 166,
+      "valid": 166
     },
     "socks4:https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/socks4/data.txt": {
-      "found": 137,
-      "valid": 137
+      "found": 186,
+      "valid": 186
     },
     "socks5:https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/socks5/data.txt": {
-      "found": 521,
-      "valid": 521
+      "found": 538,
+      "valid": 538
     }
   },
   "publication": {
