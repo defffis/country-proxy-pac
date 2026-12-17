@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "status": "ok",
+    "proxy": "176.88.191.237:8080",
+    "type": "http",
+    "ip": "176.88.191.237",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Istanbul",
+    "latency_ms": 8657,
+    "ip_check": "https://icanhazip.com/",
+    "https_check": "https://www.google.com/generate_204"
+  }
+]
