@@ -1,86 +1,62 @@
 [
   {
     "status": "ok",
-    "proxy": "20.235.56.94:8080",
-    "type": "http",
-    "ip": "20.235.56.94",
-    "country_code": "IN",
-    "country": "India",
-    "city": "Chennai",
-    "latency_ms": 2721,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "45.194.41.231:8080",
-    "type": "http",
-    "ip": "45.194.41.231",
-    "country_code": "IN",
-    "country": "India",
-    "city": "Mumbai",
-    "latency_ms": 2731,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
     "proxy": "139.59.1.14:8080",
     "type": "http",
     "ip": "139.59.1.14",
     "country_code": "IN",
     "country": "India",
     "city": "Bengaluru",
-    "latency_ms": 2936,
+    "latency_ms": 2562,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "45.194.2.104:8080",
+    "proxy": "20.235.56.94:8080",
     "type": "http",
-    "ip": "45.194.2.104",
+    "ip": "20.235.56.94",
     "country_code": "IN",
     "country": "India",
-    "city": "Dadri",
-    "latency_ms": 3716,
+    "city": "Chennai",
+    "latency_ms": 2692,
     "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+    "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "154.201.127.230:8080",
+    "proxy": "45.194.90.194:8080",
     "type": "http",
-    "ip": "154.201.127.230",
+    "ip": "45.194.90.194",
     "country_code": "IN",
     "country": "India",
     "city": "Dadri",
-    "latency_ms": 6079,
-    "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://example.com/"
+    "latency_ms": 2722,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "45.194.3.132:8080",
+    "proxy": "45.194.90.165:8080",
     "type": "http",
-    "ip": "45.194.3.132",
+    "ip": "45.194.90.165",
     "country_code": "IN",
     "country": "India",
     "city": "Dadri",
-    "latency_ms": 6151,
-    "ip_check": "https://icanhazip.com/",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+    "latency_ms": 2877,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "103.103.3.6:8080",
+    "proxy": "45.195.91.59:8080",
     "type": "http",
-    "ip": "103.103.3.6",
+    "ip": "45.195.91.59",
     "country_code": "IN",
     "country": "India",
-    "city": "Asansol",
-    "latency_ms": 8395,
-    "ip_check": "https://api64.ipify.org?format=json",
+    "city": "Dadri",
+    "latency_ms": 4421,
+    "ip_check": "https://ifconfig.me/ip",
     "https_check": "https://www.google.com/generate_204"
   }
 ]
