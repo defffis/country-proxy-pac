@@ -1,14 +1,14 @@
 [
   {
     "status": "ok",
-    "proxy": "185.238.238.49:58080",
-    "type": "http",
-    "ip": "185.238.236.99",
+    "proxy": "185.14.149.33:4145",
+    "type": "socks4",
+    "ip": "185.14.148.66",
     "country_code": "PL",
     "country": "Poland",
-    "city": "Strzelin",
-    "latency_ms": 15833,
-    "ip_check": "https://icanhazip.com/",
-    "https_check": "https://example.com/"
+    "city": "Zielona Gora",
+    "latency_ms": 2772,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.google.com/generate_204"
   }
 ]
