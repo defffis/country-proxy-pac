@@ -1,26 +1,14 @@
 [
   {
     "status": "ok",
-    "proxy": "176.235.182.90:1080",
+    "proxy": "85.105.194.113:4153",
     "type": "socks4",
-    "ip": "176.235.182.90",
+    "ip": "85.105.194.113",
     "country_code": "TR",
     "country": "Turkey",
-    "city": "Istanbul",
-    "latency_ms": 6512,
-    "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://example.com/"
-  },
-  {
-    "status": "ok",
-    "proxy": "176.88.191.150:1080",
-    "type": "socks4",
-    "ip": "176.88.191.150",
-    "country_code": "TR",
-    "country": "Turkey",
-    "city": "Istanbul",
-    "latency_ms": 9563,
-    "ip_check": "https://api64.ipify.org?format=json",
+    "city": "Turgutlu",
+    "latency_ms": 3363,
+    "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   }
 ]
