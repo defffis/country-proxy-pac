@@ -7,7 +7,7 @@
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 1365,
+    "latency_ms": 1181,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -19,32 +19,20 @@
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 1472,
+    "latency_ms": 1317,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "57.128.249.250:9052",
+    "proxy": "157.90.113.23:9052",
     "type": "socks5",
     "ip": "31.58.214.171",
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "Maidenhead",
-    "latency_ms": 2329,
+    "latency_ms": 7389,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "82.163.195.174:1080",
-    "type": "socks5",
-    "ip": "82.163.195.174",
-    "country_code": "GB",
-    "country": "United Kingdom",
-    "city": "London",
-    "latency_ms": 3040,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   }
 ]
