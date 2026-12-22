@@ -1,15 +1,51 @@
 [
   {
     "status": "ok",
+    "proxy": "185.14.149.33:4145",
+    "type": "socks4",
+    "ip": "185.14.148.66",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Zielona Gora",
+    "latency_ms": 1789,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
     "proxy": "185.32.4.65:4153",
     "type": "socks4",
     "ip": "185.32.4.102",
     "country_code": "PL",
     "country": "Poland",
     "city": "Recz",
-    "latency_ms": 1794,
-    "ip_check": "https://api.ipify.org?format=json",
+    "latency_ms": 2187,
+    "ip_check": "https://ifconfig.me/ip",
     "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "185.32.4.110:4153",
+    "type": "socks4",
+    "ip": "185.32.4.110",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Recz",
+    "latency_ms": 2957,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://example.com/"
+  },
+  {
+    "status": "ok",
+    "proxy": "185.79.243.153:38431",
+    "type": "socks4",
+    "ip": "185.79.243.153",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Myszkow",
+    "latency_ms": 3491,
+    "ip_check": "https://icanhazip.com/",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   },
   {
     "status": "ok",
@@ -19,33 +55,9 @@
     "country_code": "PL",
     "country": "Poland",
     "city": "Warsaw",
-    "latency_ms": 1818,
-    "ip_check": "https://api.ipify.org?format=json",
+    "latency_ms": 3589,
+    "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "185.32.4.102:4153",
-    "type": "socks4",
-    "ip": "185.32.4.102",
-    "country_code": "PL",
-    "country": "Poland",
-    "city": "Recz",
-    "latency_ms": 2384,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://example.com/"
-  },
-  {
-    "status": "ok",
-    "proxy": "185.32.4.126:4153",
-    "type": "socks4",
-    "ip": "185.32.4.126",
-    "country_code": "PL",
-    "country": "Poland",
-    "city": "Recz",
-    "latency_ms": 3234,
-    "ip_check": "https://ifconfig.me/ip",
-    "https_check": "https://example.com/"
   },
   {
     "status": "ok",
@@ -55,7 +67,7 @@
     "country_code": "PL",
     "country": "Poland",
     "city": "Warsaw",
-    "latency_ms": 4708,
+    "latency_ms": 5578,
     "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   }

@@ -7,19 +7,7 @@
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 1546,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "153.72.224.240:8080",
-    "type": "http",
-    "ip": "153.72.181.105",
-    "country_code": "GB",
-    "country": "United Kingdom",
-    "city": "London",
-    "latency_ms": 1573,
+    "latency_ms": 1277,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -31,20 +19,44 @@
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 1645,
+    "latency_ms": 1374,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "111.119.162.248:10900",
-    "type": "socks5",
-    "ip": "8.208.75.96",
+    "proxy": "153.72.224.240:8080",
+    "type": "http",
+    "ip": "153.72.181.105",
     "country_code": "GB",
     "country": "United Kingdom",
     "city": "London",
-    "latency_ms": 11526,
-    "ip_check": "https://api64.ipify.org?format=json",
+    "latency_ms": 1702,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "81.168.119.85:5443",
+    "type": "http",
+    "ip": "81.168.119.85",
+    "country_code": "GB",
+    "country": "United Kingdom",
+    "city": "London",
+    "latency_ms": 3037,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "157.90.113.23:9052",
+    "type": "socks5",
+    "ip": "81.168.83.155",
+    "country_code": "GB",
+    "country": "United Kingdom",
+    "city": "London",
+    "latency_ms": 5411,
+    "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   }
 ]
