@@ -7,7 +7,19 @@
     "country_code": "PL",
     "country": "Poland",
     "city": "Recz",
-    "latency_ms": 1519,
+    "latency_ms": 1207,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "185.14.149.33:4145",
+    "type": "socks4",
+    "ip": "185.14.148.66",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Zielona Gora",
+    "latency_ms": 1434,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -19,33 +31,21 @@
     "country_code": "PL",
     "country": "Poland",
     "city": "Warsaw",
-    "latency_ms": 1690,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "31.42.2.113:5678",
-    "type": "socks4",
-    "ip": "31.42.1.124",
-    "country_code": "PL",
-    "country": "Poland",
-    "city": "Czestochowa",
-    "latency_ms": 1774,
+    "latency_ms": 2828,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   },
   {
     "status": "ok",
-    "proxy": "185.149.202.10:1080",
+    "proxy": "91.150.189.122:1080",
     "type": "socks4",
-    "ip": "185.149.202.10",
+    "ip": "91.150.189.122",
     "country_code": "PL",
     "country": "Poland",
-    "city": "Zakopane",
-    "latency_ms": 5578,
+    "city": "Rzeszow",
+    "latency_ms": 3409,
     "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://example.com/"
+    "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
@@ -55,20 +55,20 @@
     "country_code": "PL",
     "country": "Poland",
     "city": "Warsaw",
-    "latency_ms": 6105,
-    "ip_check": "https://ifconfig.me/ip",
+    "latency_ms": 3905,
+    "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "82.160.138.58:1080",
+    "proxy": "77.65.50.118:34159",
     "type": "socks4",
-    "ip": "82.160.138.58",
+    "ip": "77.65.50.118",
     "country_code": "PL",
     "country": "Poland",
-    "city": "Kozmin Wielkopolski",
-    "latency_ms": 8758,
+    "city": "Poznan",
+    "latency_ms": 4731,
     "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://example.com/"
+    "https_check": "https://www.google.com/generate_204"
   }
 ]
