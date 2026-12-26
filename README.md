@@ -9,7 +9,7 @@
 <!-- AUTO-STATS:START -->
 ## Текущая статистика
 
-> Последнее обновление: **2026-12-26T18:59:46Z**
+> Последнее обновление: **2026-12-26T22:55:34Z**
 
 ### Общая статистика сбора
 
@@ -17,17 +17,17 @@
 |---|---:|
 | Источников | 20 |
 | Кандидатов обработано | 20 000 |
-| TCP-live кандидатов | 11 355 |
-| HTTP проверено | 1 868 |
-| HTTPS proxy проверено | 8 901 |
-| SOCKS4 проверено | 586 |
-| SOCKS5 проверено | 0 |
-| Найден внешний IP | 369 |
-| Успешный HTTPS probe | 205 |
-| Успешный GeoIP | 205 |
-| Рабочих proxy по целевым странам | 30 |
-| HTTP/HTTPS endpoints для PAC | 19 |
-| SOCKS endpoints для PAC | 11 |
+| TCP-live кандидатов | 7 996 |
+| HTTP проверено | 1 531 |
+| HTTPS proxy проверено | 5 575 |
+| SOCKS4 проверено | 541 |
+| SOCKS5 проверено | 349 |
+| Найден внешний IP | 343 |
+| Успешный HTTPS probe | 209 |
+| Успешный GeoIP | 209 |
+| Рабочих proxy по целевым странам | 40 |
+| HTTP/HTTPS endpoints для PAC | 21 |
+| SOCKS endpoints для PAC | 19 |
 | Максимум кандидатов | 20 000 |
 | Параллельных workers | 100 |
 
@@ -35,56 +35,56 @@
 
 | Страна | Working | HTTP | HTTPS | SOCKS4 | SOCKS5 | PAC HTTP/HTTPS | PAC SOCKS | Best latency |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🇹🇷 Турция (`TR`) | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 7 367 ms |
-| 🇮🇳 Индия (`IN`) | 9 | 4 | 0 | 5 | 0 | 4 | 5 | 2 542 ms |
-| 🇵🇱 Польша (`PL`) | 4 | 0 | 0 | 4 | 0 | 0 | 4 | — |
-| 🇳🇱 Нидерланды (`NL`) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| 🇩🇪 Германия (`DE`) | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 6 238 ms |
-| 🇺🇸 США (`US`) | 13 | 12 | 0 | 1 | 0 | 12 | 1 | 227 ms |
-| 🇬🇧 Великобритания (`GB`) | 2 | 1 | 0 | 1 | 0 | 1 | 1 | 1 088 ms |
+| 🇹🇷 Турция (`TR`) | 3 | 1 | 0 | 2 | 0 | 1 | 2 | 7 337 ms |
+| 🇮🇳 Индия (`IN`) | 13 | 4 | 0 | 6 | 3 | 4 | 9 | 2 730 ms |
+| 🇵🇱 Польша (`PL`) | 1 | 0 | 0 | 1 | 0 | 0 | 1 | — |
+| 🇳🇱 Нидерланды (`NL`) | 3 | 3 | 0 | 0 | 0 | 3 | 0 | 2 709 ms |
+| 🇩🇪 Германия (`DE`) | 4 | 3 | 0 | 0 | 1 | 3 | 1 | 1 901 ms |
+| 🇺🇸 США (`US`) | 14 | 9 | 0 | 4 | 1 | 9 | 5 | 444 ms |
+| 🇬🇧 Великобритания (`GB`) | 2 | 1 | 0 | 0 | 1 | 1 | 1 | 1 937 ms |
 
 ### PAC files
 
 | PAC | Рабочих endpoints | Ссылка |
 |---|---:|---|
 | `turkey.pac` | 1 | [`turkey.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/turkey.pac) |
-| `turkey-socks.pac` | 0 | [`turkey-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/turkey-socks.pac) |
+| `turkey-socks.pac` | 2 | [`turkey-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/turkey-socks.pac) |
 | `india.pac` | 4 | [`india.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/india.pac) |
-| `india-socks.pac` | 5 | [`india-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/india-socks.pac) |
+| `india-socks.pac` | 9 | [`india-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/india-socks.pac) |
 | `poland.pac` | 0 | [`poland.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/poland.pac) |
-| `poland-socks.pac` | 4 | [`poland-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/poland-socks.pac) |
-| `netherlands.pac` | 0 | [`netherlands.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/netherlands.pac) |
+| `poland-socks.pac` | 1 | [`poland-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/poland-socks.pac) |
+| `netherlands.pac` | 3 | [`netherlands.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/netherlands.pac) |
 | `netherlands-socks.pac` | 0 | [`netherlands-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/netherlands-socks.pac) |
-| `germany.pac` | 1 | [`germany.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/germany.pac) |
-| `germany-socks.pac` | 0 | [`germany-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/germany-socks.pac) |
-| `usa.pac` | 12 | [`usa.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/usa.pac) |
-| `usa-socks.pac` | 1 | [`usa-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/usa-socks.pac) |
+| `germany.pac` | 3 | [`germany.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/germany.pac) |
+| `germany-socks.pac` | 1 | [`germany-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/germany-socks.pac) |
+| `usa.pac` | 9 | [`usa.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/usa.pac) |
+| `usa-socks.pac` | 5 | [`usa-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/usa-socks.pac) |
 | `uk.pac` | 1 | [`uk.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/uk.pac) |
 | `uk-socks.pac` | 1 | [`uk-socks.pac`](https://raw.githubusercontent.com/defffis/country-proxy-pac/main/pac/uk-socks.pac) |
 
 <details>
 <summary>English statistics</summary>
 
-> Last update: **2026-12-26T18:59:46Z**
+> Last update: **2026-12-26T22:55:34Z**
 
 | Metric | Value |
 |---|---:|
 | Sources | 20 |
 | Candidates processed | 20 000 |
-| TCP-live candidates | 11 355 |
-| Working target-country proxies | 30 |
-| HTTP/HTTPS PAC endpoints | 19 |
-| SOCKS PAC endpoints | 11 |
+| TCP-live candidates | 7 996 |
+| Working target-country proxies | 40 |
+| HTTP/HTTPS PAC endpoints | 21 |
+| SOCKS PAC endpoints | 19 |
 
 | Country | Working | HTTP | HTTPS | SOCKS4 | SOCKS5 | PAC HTTP/HTTPS | PAC SOCKS | Best latency |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🇹🇷 Turkey (`TR`) | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 7 367 ms |
-| 🇮🇳 India (`IN`) | 9 | 4 | 0 | 5 | 0 | 4 | 5 | 2 542 ms |
-| 🇵🇱 Poland (`PL`) | 4 | 0 | 0 | 4 | 0 | 0 | 4 | — |
-| 🇳🇱 Netherlands (`NL`) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| 🇩🇪 Germany (`DE`) | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 6 238 ms |
-| 🇺🇸 United States (`US`) | 13 | 12 | 0 | 1 | 0 | 12 | 1 | 227 ms |
-| 🇬🇧 United Kingdom (`GB`) | 2 | 1 | 0 | 1 | 0 | 1 | 1 | 1 088 ms |
+| 🇹🇷 Turkey (`TR`) | 3 | 1 | 0 | 2 | 0 | 1 | 2 | 7 337 ms |
+| 🇮🇳 India (`IN`) | 13 | 4 | 0 | 6 | 3 | 4 | 9 | 2 730 ms |
+| 🇵🇱 Poland (`PL`) | 1 | 0 | 0 | 1 | 0 | 0 | 1 | — |
+| 🇳🇱 Netherlands (`NL`) | 3 | 3 | 0 | 0 | 0 | 3 | 0 | 2 709 ms |
+| 🇩🇪 Germany (`DE`) | 4 | 3 | 0 | 0 | 1 | 3 | 1 | 1 901 ms |
+| 🇺🇸 United States (`US`) | 14 | 9 | 0 | 4 | 1 | 9 | 5 | 444 ms |
+| 🇬🇧 United Kingdom (`GB`) | 2 | 1 | 0 | 0 | 1 | 1 | 1 | 1 937 ms |
 
 </details>
 <!-- AUTO-STATS:END -->
