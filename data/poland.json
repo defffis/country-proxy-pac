@@ -1,13 +1,13 @@
 [
   {
     "status": "ok",
-    "proxy": "185.32.4.102:4153",
+    "proxy": "185.32.4.110:4153",
     "type": "socks4",
-    "ip": "185.32.4.102",
+    "ip": "185.32.4.110",
     "country_code": "PL",
     "country": "Poland",
     "city": "Recz",
-    "latency_ms": 1279,
+    "latency_ms": 1796,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
@@ -19,44 +19,56 @@
     "country_code": "PL",
     "country": "Poland",
     "city": "Rzeszow",
-    "latency_ms": 1371,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "31.42.2.113:5678",
-    "type": "socks4",
-    "ip": "31.42.1.124",
-    "country_code": "PL",
-    "country": "Poland",
-    "city": "Czestochowa",
-    "latency_ms": 1533,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "185.14.149.33:4145",
-    "type": "socks4",
-    "ip": "185.14.148.66",
-    "country_code": "PL",
-    "country": "Poland",
-    "city": "Zielona Gora",
-    "latency_ms": 4320,
-    "ip_check": "https://ifconfig.me/ip",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "178.183.230.79:1080",
-    "type": "socks5",
-    "ip": "178.183.230.79",
-    "country_code": "PL",
-    "country": "Poland",
-    "city": "Warsaw",
-    "latency_ms": 6704,
+    "latency_ms": 2847,
     "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
+    "proxy": "89.186.8.107:1080",
+    "type": "socks4",
+    "ip": "89.186.8.107",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Lublin",
+    "latency_ms": 3129,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
+    "proxy": "82.160.138.156:1080",
+    "type": "socks4",
+    "ip": "82.160.138.156",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Kozmin Wielkopolski",
+    "latency_ms": 4383,
+    "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "185.32.4.126:4153",
+    "type": "socks4",
+    "ip": "185.32.4.126",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Recz",
+    "latency_ms": 4384,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
+    "proxy": "77.65.50.118:34159",
+    "type": "socks4",
+    "ip": "77.65.50.118",
+    "country_code": "PL",
+    "country": "Poland",
+    "city": "Poznan",
+    "latency_ms": 8775,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   }
 ]

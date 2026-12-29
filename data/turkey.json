@@ -1,26 +1,26 @@
 [
   {
     "status": "ok",
+    "proxy": "176.235.182.90:1080",
+    "type": "socks4",
+    "ip": "176.235.182.90",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Istanbul",
+    "latency_ms": 3685,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
     "proxy": "212.125.21.189:1453",
     "type": "http",
     "ip": "212.125.21.189",
     "country_code": "TR",
     "country": "Turkey",
     "city": "Istanbul",
-    "latency_ms": 3708,
+    "latency_ms": 4275,
     "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "79.98.32.110:1080",
-    "type": "socks4",
-    "ip": "213.247.41.52",
-    "country_code": "TR",
-    "country": "Turkey",
-    "city": "Adana",
-    "latency_ms": 4520,
-    "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   },
   {
@@ -31,8 +31,68 @@
     "country_code": "TR",
     "country": "Turkey",
     "city": "Istanbul",
-    "latency_ms": 5524,
-    "ip_check": "https://api64.ipify.org?format=json",
+    "latency_ms": 7402,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://example.com/"
+  },
+  {
+    "status": "ok",
+    "proxy": "201.4.68.123:8080",
+    "type": "http",
+    "ip": "201.4.68.123",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Adana",
+    "latency_ms": 7727,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "201.4.68.80:8080",
+    "type": "http",
+    "ip": "201.4.68.80",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Adana",
+    "latency_ms": 7746,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "201.4.68.94:8080",
+    "type": "http",
+    "ip": "201.4.68.94",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Adana",
+    "latency_ms": 7824,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "201.4.68.113:8080",
+    "type": "http",
+    "ip": "201.4.68.113",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Adana",
+    "latency_ms": 7882,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "201.4.68.252:8080",
+    "type": "http",
+    "ip": "201.4.68.252",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Adana",
+    "latency_ms": 7915,
+    "ip_check": "https://ifconfig.me/ip",
     "https_check": "https://www.google.com/generate_204"
   }
 ]
