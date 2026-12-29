@@ -1,14 +1,74 @@
 [
   {
     "status": "ok",
-    "proxy": "111.119.162.248:10926",
-    "type": "http",
-    "ip": "193.29.139.234",
+    "proxy": "152.53.106.239:1080",
+    "type": "socks5",
+    "ip": "152.53.106.239",
     "country_code": "NL",
     "country": "Netherlands",
     "city": "Amsterdam",
-    "latency_ms": 8697,
+    "latency_ms": 1330,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "95.85.24.83:8118",
+    "type": "http",
+    "ip": "95.85.24.83",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "latency_ms": 1826,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://example.com/"
+  },
+  {
+    "status": "ok",
+    "proxy": "37.18.73.60:5566",
+    "type": "socks4",
+    "ip": "5.2.69.84",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "latency_ms": 5126,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
+    "proxy": "57.128.231.218:1009",
+    "type": "socks4",
+    "ip": "136.176.239.247",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "latency_ms": 5704,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "158.101.8.92:1080",
+    "type": "socks5",
+    "ip": "192.42.116.105",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "latency_ms": 8449,
     "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "163.172.80.153:1080",
+    "type": "socks5",
+    "ip": "185.107.56.50",
+    "country_code": "NL",
+    "country": "Netherlands",
+    "city": "Roosendaal",
+    "latency_ms": 13015,
+    "ip_check": "https://icanhazip.com/",
+    "https_check": "https://example.com/"
   }
 ]
