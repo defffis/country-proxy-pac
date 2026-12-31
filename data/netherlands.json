@@ -7,68 +7,32 @@
     "country_code": "NL",
     "country": "Netherlands",
     "city": "Gemeente Utrecht",
-    "latency_ms": 1673,
+    "latency_ms": 2215,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://example.com/"
   },
   {
     "status": "ok",
-    "proxy": "145.220.227.13:1081",
+    "proxy": "109.172.80.158:443",
     "type": "http",
-    "ip": "145.220.227.13",
+    "ip": "104.28.251.181",
     "country_code": "NL",
     "country": "Netherlands",
-    "city": "Gemeente Utrecht",
-    "latency_ms": 1679,
+    "city": "Rotterdam",
+    "latency_ms": 4271,
     "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://example.com/"
+    "https_check": "https://www.google.com/generate_204"
   },
   {
     "status": "ok",
-    "proxy": "145.220.227.14:3128",
+    "proxy": "18.222.231.188:26588",
     "type": "http",
-    "ip": "145.220.227.14",
+    "ip": "192.42.116.16",
     "country_code": "NL",
     "country": "Netherlands",
-    "city": "Gemeente Utrecht",
-    "latency_ms": 1682,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://example.com/"
-  },
-  {
-    "status": "ok",
-    "proxy": "145.220.227.13:3128",
-    "type": "http",
-    "ip": "145.220.227.13",
-    "country_code": "NL",
-    "country": "Netherlands",
-    "city": "Gemeente Utrecht",
-    "latency_ms": 1683,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://example.com/"
-  },
-  {
-    "status": "ok",
-    "proxy": "145.220.227.13:8080",
-    "type": "http",
-    "ip": "145.220.227.13",
-    "country_code": "NL",
-    "country": "Netherlands",
-    "city": "Gemeente Utrecht",
-    "latency_ms": 1696,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://example.com/"
-  },
-  {
-    "status": "ok",
-    "proxy": "145.220.227.18:1080",
-    "type": "http",
-    "ip": "145.220.227.18",
-    "country_code": "NL",
-    "country": "Netherlands",
-    "city": "Gemeente Utrecht",
-    "latency_ms": 1712,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://example.com/"
+    "city": "Amsterdam",
+    "latency_ms": 4743,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
   }
 ]
