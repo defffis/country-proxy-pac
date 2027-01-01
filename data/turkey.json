@@ -7,8 +7,20 @@
     "country_code": "TR",
     "country": "Turkey",
     "city": "Istanbul",
-    "latency_ms": 3742,
+    "latency_ms": 4135,
     "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "213.247.41.52:1080",
+    "type": "socks4",
+    "ip": "213.247.41.52",
+    "country_code": "TR",
+    "country": "Turkey",
+    "city": "Adana",
+    "latency_ms": 5429,
+    "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
   }
 ]
