@@ -1,39 +1,15 @@
 [
   {
     "status": "ok",
-    "proxy": "139.59.1.14:80",
+    "proxy": "139.59.1.14:8080",
     "type": "http",
     "ip": "139.59.1.14",
     "country_code": "IN",
     "country": "India",
     "city": "Bengaluru",
-    "latency_ms": 2771,
+    "latency_ms": 2670,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "49.207.7.77:8080",
-    "type": "http",
-    "ip": "49.207.7.77",
-    "country_code": "IN",
-    "country": "India",
-    "city": "Hyderabad",
-    "latency_ms": 3966,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://example.com/"
-  },
-  {
-    "status": "ok",
-    "proxy": "139.59.1.14:8080",
-    "type": "http",
-    "ip": "2400:6180:100:d0::40c:2001",
-    "country_code": "IN",
-    "country": "India",
-    "city": "Bengaluru",
-    "latency_ms": 4670,
-    "ip_check": "https://api64.ipify.org?format=json",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   },
   {
     "status": "ok",
@@ -43,21 +19,9 @@
     "country_code": "IN",
     "country": "India",
     "city": "Delhi",
-    "latency_ms": 6965,
+    "latency_ms": 3050,
     "ip_check": "https://api.ipify.org?format=json",
     "https_check": "https://www.google.com/generate_204"
-  },
-  {
-    "status": "ok",
-    "proxy": "103.178.176.9:8080",
-    "type": "http",
-    "ip": "103.178.176.14",
-    "country_code": "IN",
-    "country": "India",
-    "city": "Dadri",
-    "latency_ms": 8128,
-    "ip_check": "https://api.ipify.org?format=json",
-    "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
   },
   {
     "status": "ok",
@@ -67,8 +31,56 @@
     "country_code": "IN",
     "country": "India",
     "city": "Dadri",
-    "latency_ms": 13097,
-    "ip_check": "https://ifconfig.me/ip",
+    "latency_ms": 3337,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "61.246.30.82:8080",
+    "type": "http",
+    "ip": "61.246.30.82",
+    "country_code": "IN",
+    "country": "India",
+    "city": "Delhi",
+    "latency_ms": 4408,
+    "ip_check": "https://api64.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "139.59.1.14:80",
+    "type": "http",
+    "ip": "2400:6180:100:d0::40c:2001",
+    "country_code": "IN",
+    "country": "India",
+    "city": "Bengaluru",
+    "latency_ms": 4541,
+    "ip_check": "https://api64.ipify.org?format=json",
     "https_check": "https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "status": "ok",
+    "proxy": "114.79.168.18:8080",
+    "type": "http",
+    "ip": "114.79.168.18",
+    "country_code": "IN",
+    "country": "India",
+    "city": "Bengaluru",
+    "latency_ms": 5181,
+    "ip_check": "https://api.ipify.org?format=json",
+    "https_check": "https://www.google.com/generate_204"
+  },
+  {
+    "status": "ok",
+    "proxy": "183.87.160.62:83",
+    "type": "http",
+    "ip": "183.87.160.62",
+    "country_code": "IN",
+    "country": "India",
+    "city": "Mumbai",
+    "latency_ms": 10635,
+    "ip_check": "https://ifconfig.me/ip",
+    "https_check": "https://www.google.com/generate_204"
   }
 ]
